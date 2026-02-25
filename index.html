@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVXAI — Next-Gen GPU & AI Technology</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">NX</div>
+      NVX<span>AI</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html">Get Started →</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag">// Next-Gen AI Infrastructure</div>
+        <h1 class="hero-title">
+          <span class="line1">The Future of</span>
+          <span class="line2 hero-typing">INTELLIGENCE</span>
+          <span class="line3">Accelerated</span>
+        </h1>
+        <p class="hero-desc">
+          Pushing the boundaries of GPU computing, AI acceleration, and machine learning infrastructure. Built for developers, researchers, and enterprises who demand peak performance.
+        </p>
+        <div class="hero-btns">
+          <a href="about.html" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5,3 19,12 5,21"/></svg>
+            Explore Platform
+          </a>
+          <a href="contact.html" class="btn-outline">Request Demo</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-target="10000">0</span><span style="color:var(--green)">+</span></div>
+            <div class="hero-stat-label">CUDA Cores</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-target="2.5">0</span><span style="color:var(--green)">x</span></div>
+            <div class="hero-stat-label">Faster AI Training</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-target="98">0</span><span style="color:var(--green)">%</span></div>
+            <div class="hero-stat-label">Uptime SLA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Decorative SVG -->
+    <div class="hero-visual">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="hg" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#76b900" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#76b900" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="180" fill="none" stroke="#76b900" stroke-width="0.5" opacity="0.3"/>
+        <circle cx="200" cy="200" r="140" fill="none" stroke="#76b900" stroke-width="0.5" opacity="0.2"/>
+        <circle cx="200" cy="200" r="100" fill="none" stroke="#76b900" stroke-width="0.5" opacity="0.15"/>
+        <circle cx="200" cy="200" r="60" fill="url(#hg)" opacity="0.3"/>
+        <line x1="20" y1="200" x2="380" y2="200" stroke="#76b900" stroke-width="0.4" opacity="0.2"/>
+        <line x1="200" y1="20" x2="200" y2="380" stroke="#76b900" stroke-width="0.4" opacity="0.2"/>
+        <line x1="73" y1="73" x2="327" y2="327" stroke="#76b900" stroke-width="0.4" opacity="0.15"/>
+        <line x1="327" y1="73" x2="73" y2="327" stroke="#76b900" stroke-width="0.4" opacity="0.15"/>
+        <rect x="160" y="160" width="80" height="80" fill="none" stroke="#76b900" stroke-width="1" opacity="0.5"/>
+        <rect x="175" y="175" width="50" height="50" fill="#76b900" opacity="0.1"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <div class="features-strip">
+    <div class="strip-track">
+      <span class="strip-item">CUDA Architecture</span>
+      <span class="strip-item">Tensor Core AI</span>
+      <span class="strip-item">Ray Tracing</span>
+      <span class="strip-item">Deep Learning</span>
+      <span class="strip-item">HPC Computing</span>
+      <span class="strip-item">Neural Rendering</span>
+      <span class="strip-item">AI Inference</span>
+      <span class="strip-item">Multi-GPU Scaling</span>
+      <span class="strip-item">Cloud Native</span>
+      <span class="strip-item">Edge AI</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS / CARDS -->
+  <section class="products">
+    <div class="container">
+      <div class="products-header fade-up">
+        <div class="section-label">// Product Suite</div>
+        <h2 class="section-title">Built for <span>Peak Performance</span></h2>
+        <div class="green-line"></div>
+        <p class="section-subtitle">Our full-stack platform delivers unprecedented compute power for AI training, inference, and simulation workloads.</p>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">01 — GPU COMPUTE</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="6" width="20" height="12" rx="1"/><path d="M6 2v4M10 2v4M14 2v4M18 2v4M6 18v4M10 18v4M14 18v4M18 18v4"/>
+            </svg>
+          </div>
+          <h3>GPU Accelerate</h3>
+          <p>Massively parallel processing architectures with up to 10,000+ CUDA cores for demanding AI and HPC workflows.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">02 — AI PLATFORM</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/>
+            </svg>
+          </div>
+          <h3>AI Inference</h3>
+          <p>Optimized inference pipelines leveraging Tensor Cores and INT8/FP16 precision for real-time AI deployments.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">03 — DEEP LEARNING</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+            </svg>
+          </div>
+          <h3>Neural Training</h3>
+          <p>Distributed training across multi-GPU clusters with NVLink interconnect for large language and vision models.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">04 — RAY TRACING</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="8.5" x2="22" y2="8.5"/><line x1="2" y1="15.5" x2="22" y2="15.5"/>
+            </svg>
+          </div>
+          <h3>RT Rendering</h3>
+          <p>Hardware-accelerated ray tracing with dedicated RT Cores for photorealistic rendering and simulation.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">05 — CLOUD HPC</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+            </svg>
+          </div>
+          <h3>HPC Cluster</h3>
+          <p>High-performance computing clusters for scientific simulation, molecular dynamics, and climate modeling.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+        <div class="product-card fade-up">
+          <div class="product-card-num">06 — EDGE AI</div>
+          <div class="product-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+          </div>
+          <h3>Edge Deploy</h3>
+          <p>Deploy quantized AI models to edge hardware with ultra-low latency and minimal power consumption.</p>
+          <div class="product-card-arrow">→ LEARN MORE</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS / TECH SECTION -->
+  <section class="specs">
+    <div class="container">
+      <div class="specs-inner">
+        <div class="specs-visual fade-up">
+          <div class="section-label">// System Architecture</div>
+          <div class="hex-grid" style="margin-top:24px;">
+            <div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div>
+            <div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div>
+            <div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div>
+            <div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div><div class="hex-cell"></div>
+          </div>
+          <div class="specs-list">
+            <div class="spec-row">
+              <span class="spec-name">SHADER PROCESSORS</span>
+              <span class="spec-val">10,752 CORES</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">TENSOR CORES</span>
+              <span class="spec-val">336 × 3RD GEN</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">MEMORY BANDWIDTH</span>
+              <span class="spec-val">936 GB/S</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">AI PERFORMANCE</span>
+              <span class="spec-val">165.2 TFLOPS</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-name">TDP POWER</span>
+              <span class="spec-val">350W TDP</span>
+            </div>
+          </div>
+        </div>
+        <div class="fade-up" style="animation-delay: 0.2s;">
+          <div class="section-label">// Why NVXAI</div>
+          <h2 class="section-title">Architecture<br>Built for <span>AI-First</span></h2>
+          <div class="green-line"></div>
+          <p class="section-subtitle">
+            Every transistor optimized for the AI era. Our microarchitecture delivers 3rd-generation Tensor Core performance with software-defined acceleration pipelines.
+          </p>
+          <p class="section-subtitle" style="margin-top: 16px;">
+            From natural language models to real-time simulation, our platform scales seamlessly from single workstation to hyperscale data centers.
+          </p>
+          <div style="margin-top: 40px; display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="about.html" class="btn-primary">Our Technology</a>
+            <a href="contact.html" class="btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-block">
+          <div class="stat-number"><span data-target="500">0</span><span class="stat-unit">+</span></div>
+          <div class="stat-label">Enterprise Clients</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number"><span data-target="165">0</span><span class="stat-unit">T</span></div>
+          <div class="stat-label">FLOPS Performance</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number"><span data-target="42">0</span><span class="stat-unit">+</span></div>
+          <div class="stat-label">Countries Deployed</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number"><span data-target="99">0</span><span class="stat-unit">%</span></div>
+          <div class="stat-label">System Uptime</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="section-label" style="justify-content: center; display: flex;">//  Ready to Accelerate?</div>
+      <h2 class="cta-banner-title">Start Building <span style="color: var(--green);">Today</span></h2>
+      <p>Join hundreds of AI teams already pushing the limits with NVXAI infrastructure.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn-primary">Request Access</a>
+        <a href="about.html" class="btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size: 1.1rem;">
+            <div class="nav-logo-icon">NX</div>
+            NVX<span>AI</span>
+          </a>
+          <p>Next-generation GPU and AI infrastructure for researchers, developers, and enterprises building the future of intelligent computing.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-btn" aria-label="GitHub">GH</a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#">GPU Compute</a></li>
+            <li><a href="#">AI Inference</a></li>
+            <li><a href="#">HPC Cluster</a></li>
+            <li><a href="#">Edge AI</a></li>
+            <li><a href="#">Ray Tracing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">SDK</a></li>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 NVXAI CORPORATION. ALL RIGHTS RESERVED.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
